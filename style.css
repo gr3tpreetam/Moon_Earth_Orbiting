@@ -1,0 +1,88 @@
+body,
+html {
+  margin: 0;
+  padding: 0;
+  width: 100%;
+  height: 100%;
+  background: radial-gradient(circle at center, #000000, #050020);
+  overflow: hidden;
+  font-family: sans-serif;
+}
+.space {
+  position: relative;
+  width: 100vw;
+  height: 100vh;
+}
+.earth {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  width: 20vw;
+  max-width: 200px;
+  height: 20vw;
+  max-height: 200px;
+  border-radius: 50%;
+  background: radial-gradient(circle at 30% 30%, #2e6eb5, #14477d);
+  box-shadow: 0 0 50px rgba(46, 110, 181, 0.7);
+  transform: translate(-50%, -50%);
+}
+
+.orbit {
+  position: absolute;
+  width: 40vw;
+  height: 40vw;
+  max-width: 400px;
+  max-height: 400px;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  border-radius: 50%;
+  animation: rotateOrbit 10s linear infinite;
+}
+.moon {
+  position: absolute;
+  top: 50%;
+  left: 100%;
+  width: 5vw;
+  max-width: 40px;
+  height: 5vw;
+  max-height: 40px;
+  background: radial-gradient(circle at 30% 30%, #dddddd, #aaaaaa);
+  border-radius: 50%;
+  box-shadow: 0 0 15px rgba(255, 255, 255, 0.6);
+  transform: translate(-50%, -50%);
+  animation: rotateMoon 3s linear infinite;
+}
+@keyframes rotateMoon {
+  0% {
+    transform: translate(-50%, -50%) rotate(0deg);
+  }
+  100% {
+    transform: translate(-50%, -50%) rotate(360deg);
+  }
+}
+@keyframes rotateOrbit {
+  0% {
+    transform: translate(-50%, -50%) rotate(0deg);
+  }
+  100% {
+    transform: translate(-50%, -50%) rotate(360deg);
+  }
+}
+.star {
+  position: absolute;
+  width: 2px;
+  height: 2px;
+  background: white;
+  border-radius: 50%;
+  animation: twinkle 2s infinite alternate;
+}
+
+@keyframes twinkle {
+  0% {
+    opacity: 0.3;
+  }
+  100% {
+    opacity: 1;
+  }
+}
